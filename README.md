@@ -27,4 +27,6 @@ The [browser tools](https://browserfileconverter.com/how-it-works) process files
 
 [Privacy and security](https://browserfileconverter.com/privacy) · [Email safety](https://browserfileconverter.com/email-communications) · [Release notes](https://browserfileconverter.com/updates)
 
+Our [AI Watchdog](https://browserfileconverter.com/ai-watchdog) checks public sources daily for sites posing as Browser File Converter and possible copies of our tools, guides and artwork. It never scans your files. [Report a suspicious page privately](https://browserfileconverter.com/contact#watchdog) for human review.
+
 **Report a problem privately** through [Contact us](https://browserfileconverter.com/contact). Include the tool name, browser, expected result and what happened. Use made-up examples. Keep security concerns out of public discussions and never send files, passwords, keys or confidential data.
