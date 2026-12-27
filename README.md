@@ -4,6 +4,8 @@
 
 This repository contains public guides and examples. The application source stays private.
 
+If these tools helped you, [support Browser File Converter on SaaSHub](https://www.saashub.com/launch/s/browser-file-converter). Confirm your email on SaaSHub so your support counts.
+
 ## Try a conversion
 
 Open [CSV to JSON](https://browserfileconverter.com/tools/csv-converter#do-json), expand **Paste text or try a sample**, and paste these two lines.
