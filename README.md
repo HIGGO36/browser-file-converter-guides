@@ -60,6 +60,17 @@ Keep column 1 for labels and column 2 for values. The Friday bar should be the l
 
 The dark pair fails the regular text contrast check. Change `#555` to `#eee`, select **Use text** again and compare the reports. Check actual text sizes, backgrounds and interactive states on the finished page too.
 
+## File guides and community votes
+
+The [Browser File Converter blog](https://browserfileconverter.com/blog) walks through common file tasks with examples you can make at home.
+
+- [Turn homework photos into one PDF](https://browserfileconverter.com/blog/photos-to-pdf-for-school) and check the reading order.
+- [Fit a photo under an upload limit](https://browserfileconverter.com/blog/compress-a-photo-under-a-size-limit) while keeping a clear copy.
+- [Make a CSV chart people can read](https://browserfileconverter.com/blog/csv-to-accessible-bar-chart) and include a table with the figures.
+- [See how voting works](https://browserfileconverter.com/blog/how-community-voting-works) or [vote on ideas](https://browserfileconverter.com/blog#vote).
+
+[Follow the RSS feed](https://browserfileconverter.com/blog/feed.xml) · [Watch the 25-second voting demo](https://browserfileconverter.com/blog#demo)
+
 ## Privacy and help
 
 The [browser tools](https://browserfileconverter.com/how-it-works) process files on your device. The separate [developer API](https://browserfileconverter.com/developers) sends files to a server for processing.
