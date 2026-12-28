@@ -1,6 +1,6 @@
 # Browser File Converter
 
-[Choose files](https://browserfileconverter.com/) to see matching tools, or [browse developer tools](https://browserfileconverter.com/developer-tools) to start with a task.
+[Choose files](https://browserfileconverter.com/) to see matching tools, or [browse all tools](https://browserfileconverter.com/tools) to start with a task.
 
 This repository contains public guides and examples. The application source stays private.
 
@@ -22,6 +22,43 @@ Choose **Use text**, then **Process files** and **Preview text**. Look for `"007
 | [Minify CSS](https://browserfileconverter.com/tools/css-minifier#do-minify) | Paste `.card { padding: 8px; }` and compare the spacing. |
 | [Check JavaScript](https://browserfileconverter.com/tools/javascript-minifier#do-validate) | Paste `const total = 2 + 3;` to check syntax without running it. |
 | [Convert JSON to CSV](https://browserfileconverter.com/tools/json-converter#do-csv) | Paste `[{"item":"Pen","qty":2}]` to create a table with two columns. |
+
+## Three examples for a class or design review
+
+Choose a tool below. In **Paste text or try a sample**, paste the example, select **Use text**, then **Process files**. Each example counts as one input, even if you download several outputs.
+
+### [Make a slide background from CSS](https://browserfileconverter.com/tools/css-to-image)
+
+```css
+.banner {
+  width: 1200px;
+  height: 630px;
+  background: linear-gradient(120deg, #13234a, #00766c);
+  color: #fff;
+}
+```
+
+Leave the size fields empty to use the dimensions in the rule. Add a title in **Text on image** or leave it blank for a reusable background. Choose PNG, JPG or WebP. This tool renders one box and rejects external resources.
+
+### [Chart a small experiment](https://browserfileconverter.com/tools/csv-to-chart)
+
+```csv
+Day,Height (cm)
+Monday,3.5
+Wednesday,4.2
+Friday,5.1
+```
+
+Keep column 1 for labels and column 2 for values. The Friday bar should be the longest. Use the SVG in your report, compare the HTML table against the original values, and review the text description before sharing.
+
+### [Compare light and dark themes](https://browserfileconverter.com/tools/css-theme-contrast)
+
+```css
+:root { --paper: #fff; --ink: #222; }
+.dark { --paper: #111; --ink: #555; }
+```
+
+The dark pair fails the regular text contrast check. Change `#555` to `#eee`, select **Use text** again and compare the reports. Check actual text sizes, backgrounds and interactive states on the finished page too.
 
 ## Privacy and help
 
