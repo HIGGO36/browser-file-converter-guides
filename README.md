@@ -60,6 +60,20 @@ Keep column 1 for labels and column 2 for values. The Friday bar should be the l
 
 The dark pair fails the regular text contrast check. Change `#555` to `#eee`, select **Use text** again and compare the reports. Check actual text sizes, backgrounds and interactive states on the finished page too.
 
+## Which option fits your project?
+
+Start with **10 free standard files a day**. Supported browser tools run on your device. The separate hosted API sends files to a server for processing.
+
+| If you need to… | Where to start |
+| --- | --- |
+| Finish three more photos today | After the free allowance, members can use [reward points](https://browserfileconverter.com/rewards) for up to three extra standard files a day at five points each. |
+| Process 60 standard files once | With all 10 free files left, a [50-file prepaid pack](https://browserfileconverter.com/pay-as-you-go) covers the rest. Unused credits carry over. PDF signing uses a separate allowance. |
+| Prepare documents and collect signatures every month | [Basic](https://browserfileconverter.com/plans) includes 1,000 files and 30 signed PDFs each month, plus three GIF exports a week. Compare Flow, Power and Lifetime for different limits. |
+| Automate recurring conversions | Try the [API suite](https://browserfileconverter.com/developers) with a sample file. The free preview allows five attempts per day. [API Launch](https://browserfileconverter.com/developer-pricing) includes 10,000 successful small-file conversions per month and three project keys. |
+| Turn a repeated task into a workflow | [Plan a custom tool](https://browserfileconverter.com/custom-tools) for your browser or [request a hosted workflow quote](https://browserfileconverter.com/enterprise). |
+
+**Launch pricing on December 30, 2026** brings the 50-file pack to $1.29 (normally $1.99) and Basic to $5.84 per month by card (normally $8.99). Eligible students can [check four monthly plans for 25% off](https://browserfileconverter.com/student-discount). The larger 35% offer takes priority while available. Discounts do not stack. [Compare current prices](https://browserfileconverter.com/plans) before buying.
+
 ## File guides and community votes
 
 The [Browser File Converter blog](https://browserfileconverter.com/blog) walks through common file tasks with examples you can make at home.
