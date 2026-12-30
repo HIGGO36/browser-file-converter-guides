@@ -6,6 +6,21 @@ This repository contains public guides and examples. The application source stay
 
 If these tools helped you, [support Browser File Converter on SaaSHub](https://www.saashub.com/launch/s/browser-file-converter). Confirm your email on SaaSHub so your support counts.
 
+## Start with a file
+
+1. Open the [Basic layout](https://browserfileconverter.com/#launch-file). New visitors start here. If you use Advanced, choose **Basic** to see the file picker. Choosing this layout is free.
+2. Look for **See how it works** on your first visit. Try **Photo**, **PDF** or **Word**. The examples show suggestions without opening a personal file or spending any File Tool Uses.
+3. Select **Choose Files**. The site suggests a compatible tool based on the type, size and number of files you pick. For example, a PNG can open in PNG to JPG.
+4. To change the task, select **See all matching tools** when more than one tool fits. Try **Compress image** instead. Your file stays selected.
+
+[My Profile](https://browserfileconverter.com/profile#balances) shows paid uses remaining and today’s free uses separately. Each successfully processed standard file counts as one use. Shared uses are already included in the paid balance. Advanced tools, reward points and PDF signing have their own limits. Look for **Use again** to return to a familiar tool.
+
+## Share File Tool Uses
+
+The receiving member opens [Share or receive File Tool Uses](https://browserfileconverter.com/profile#share-files), creates a one-time receiving code and sends it privately to the person helping them. The sender enters the code and amount, checks the last six characters with the recipient, and confirms. The recipient can then refresh My Profile. Codes expire in 24 hours. Never share a password.
+
+Eligible members can send up to 50 uses per UTC day from their own prepaid card packs. Members on the paid Basic plan alone can receive only. For supervised work with a child, use the [family workspace](https://browserfileconverter.com/family).
+
 ## Try a conversion
 
 Open [CSV to JSON](https://browserfileconverter.com/tools/csv-converter#do-json), expand **Paste text or try a sample**, and paste these two lines.
@@ -62,12 +77,12 @@ The dark pair fails the regular text contrast check. Change `#555` to `#eee`, se
 
 ## Which option fits your project?
 
-Start with **10 free standard files a day**. Supported browser tools run on your device. The separate hosted API sends files to a server for processing.
+Start with **10 free File Tool Uses a day** for standard tools. Supported browser tools run on your device. The separate hosted API sends files to a server for processing.
 
 | If you need to… | Where to start |
 | --- | --- |
 | Finish three more photos today | After the free allowance, members can use [reward points](https://browserfileconverter.com/rewards) for up to three extra standard files a day at five points each. |
-| Process 60 standard files once | With all 10 free files left, a [50-file prepaid pack](https://browserfileconverter.com/pay-as-you-go) covers the rest. Unused credits carry over. PDF signing uses a separate allowance. |
+| Process 60 standard files once | With 10 free uses left, [50 prepaid File Tool Uses](https://browserfileconverter.com/pay-as-you-go) cover the rest. Unused paid uses carry over. PDF signing uses a separate allowance. |
 | Prepare documents and collect signatures every month | [Basic](https://browserfileconverter.com/plans) includes 1,000 files and 30 signed PDFs each month, plus three GIF exports a week. Compare Flow, Power and Lifetime for different limits. |
 | Automate recurring conversions | Try the [API suite](https://browserfileconverter.com/developers) with a sample file. The free preview allows five attempts per day. [API Launch](https://browserfileconverter.com/developer-pricing) includes 10,000 successful small-file conversions per month and three project keys. |
 | Turn a repeated task into a workflow | [Plan a custom tool](https://browserfileconverter.com/custom-tools) for your browser or [request a hosted workflow quote](https://browserfileconverter.com/enterprise). |
