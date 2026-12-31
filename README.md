@@ -89,6 +89,20 @@ Start with **10 free File Tool Uses a day** for standard tools. Supported browse
 
 **Launch pricing on December 30, 2026** brings the 50-file pack to $1.29 (normally $1.99) and Basic to $5.84 per month by card (normally $8.99). Eligible students can [check four monthly plans for 25% off](https://browserfileconverter.com/student-discount). The larger 35% offer takes priority while available. Discounts do not stack. [Compare current prices](https://browserfileconverter.com/plans) before buying.
 
+## Watch a walkthrough
+
+[Browse all 46 video guides](https://browserfileconverter.com/watch) or pick the task you want to try. Each guide includes English captions and a transcript. For the new plan demos, select **Read the steps** to follow along at your own pace.
+
+| I want to… | Watch |
+| --- | --- |
+| Compare a monthly plan with a one-time purchase | [Personal plans](https://browserfileconverter.com/watch/personal-plans) · [Basic or prepaid files?](https://browserfileconverter.com/watch/basic-plan) · [Pay As You Go](https://browserfileconverter.com/watch/pay-as-you-go) |
+| Check the limits for my work | [Flow and GIF exports](https://browserfileconverter.com/watch/flow-plan) · [Power for high-volume work](https://browserfileconverter.com/watch/power-plan) · [Lifetime monthly limits](https://browserfileconverter.com/watch/lifetime-plan) |
+| Set up a project | [Developer API plans](https://browserfileconverter.com/watch/developer-api-plans) · [Launch, Growth and Scale](https://browserfileconverter.com/watch/api-plan-limits) · [API Management Suite](https://browserfileconverter.com/watch/api-management-suite) |
+| Sign a PDF or review a conversation | [Signer Max or credits?](https://browserfileconverter.com/watch/signing-credits) · [Review Plus in Chat Brief](https://browserfileconverter.com/watch/review-plus) |
+| Help a student or family member | [Student discounts](https://browserfileconverter.com/watch/student-discounts) · [ProofPeel access](https://browserfileconverter.com/watch/proofpeel-access) · [Share prepaid uses](https://browserfileconverter.com/watch/share-file-uses) |
+| Review a payment | [Shopping cart](https://browserfileconverter.com/watch/payment-options) · [Stripe checkout](https://browserfileconverter.com/watch/stripe-checkout) · [Crypto payments and order status](https://browserfileconverter.com/watch/crypto-payments) |
+| Change my subscription | [Monthly add-ons](https://browserfileconverter.com/watch/monthly-add-ons) · [Cancellations and refunds](https://browserfileconverter.com/watch/cancellations-refunds) |
+
 ## File guides and community votes
 
 The [Browser File Converter blog](https://browserfileconverter.com/blog) walks through common file tasks with examples you can make at home.
